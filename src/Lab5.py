@@ -34,7 +34,7 @@ def login():
             
 #註冊功能
 def sign_up():
-    global entry_new_user, entry_new_pwd, entry_pwd_confirm #global variables    
+    global entry_new_user, entry_new_pwd, entry_pwd_confirm, window_signup #global variables
 
     #創建註冊視窗
     window_signup = tk.Toplevel(window)
